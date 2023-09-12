@@ -8,6 +8,7 @@ Currently it's in early beta.
 * Download latest version from [Releases](https://github.com/piotrulos/DVModAPI/releases)
 * Install it as regular mod for UMM
 * (For modders) If you want to use it's features in your mod, just add `DVModAPI.dll` as reference
+* **Do not** bundle DVModAPI with your mod in zip file to avoid accidental downgrades, always point users to latest version in [Releases](https://github.com/piotrulos/DVModAPI/releases)
 
 # Current features and how to use them
 * [[Derail Valley specific entry points]] (OnMenuLoad, OnGameLoad, OnSave)
