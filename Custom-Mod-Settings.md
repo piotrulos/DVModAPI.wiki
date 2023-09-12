@@ -50,15 +50,27 @@ similar values to `ModSettingsSliderInt` except:
 
 ### Usage Examples 
 ```csharp
-ModSettingsSlider my_TestSlider;
+public static ModSettingsSlider myTestSlider;
             
 private static void MyModSettings()
 {
-    my_TestSlider = DVModSettings.AddSlider("my_TestSlider", "This is Slider (float)", "This is float slider between 5 and 15 with default value 6.5f", 5f, 15f, 6.5f);
-
+    myTestSlider = DVModSettings.AddSlider("myTestSlider", "This is Slider (float)", "This is float slider between 5 and 15 with default value 6.5f", 5f, 15f, 6.5f);
 }
 ```
 **Result**   
 Float slider with range from 5 to 15 with default value as 6.5f   
-![obraz](https://github.com/piotrulos/DVModAPI/assets/4009096/4ca1c45e-e639-42e0-a483-a09b301dee81)
+![obraz](https://github.com/piotrulos/DVModAPI/assets/4009096/4ca1c45e-e639-42e0-a483-a09b301dee81)        
 
+You can access it's value anywhere using `myTestSlider.GetValue()`
+
+```csharp
+public static ModSettingsSliderInt myTestSlider;
+            
+private static void MyModSettings()
+{
+    myTestSlider = DVModSettings.AddSlider("TestSliderText", "This is Slider (text)", "This is float slider that has text as values", new string[] { "value1","value2","value3"});
+}
+```
+**Result**   
+Slider with text values, range is from 0 to based on array lenght.    
+![obraz](https://github.com/piotrulos/DVModAPI/assets/4009096/d0a09222-ca4c-4169-821c-ef7604f63131)
