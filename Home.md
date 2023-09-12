@@ -13,3 +13,5 @@ Currently it's in early beta.
 * [[Derail Valley specific entry points]] (OnMenuLoad, OnGameLoad, OnSave)
 * [[Load Assets functions]]
 * [[Custom Mod Settings]] (requires [Better Mod Menu UI](https://www.nexusmods.com/derailvalley/mods/422))
+
+More features is currently under development...
