@@ -17,4 +17,4 @@ private static void MyModSettings()
     //Create your settings here
 }
 ```
-Any examples below that shows how to create settings are done inside `MyModSettings()`
+Any examples below that shows how to create settings are done inside `MyModSettings()` created using above example
