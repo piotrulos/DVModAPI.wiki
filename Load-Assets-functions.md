@@ -1,5 +1,8 @@
 A small helpful API that loads Assets or Textures from your mod folder
 
+## DVModAssets.MainUIFont
+Get a reference to Main UI Font as `TMP_FontAsset`    
+
 ## DVModAssets.LoadAssetBundle
 You can use this to load your custom asset bundle made in unity.
 
