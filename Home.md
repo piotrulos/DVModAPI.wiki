@@ -11,6 +11,7 @@ Currently it's in early beta.
 * **Do not** bundle DVModAPI with your mod in zip file to avoid accidental downgrades, always point users to latest version in [Releases](https://github.com/piotrulos/DVModAPI/releases)
 
 # Current features and how to use them
+* Check if VR is enabled using `DVModAPI.VRMode` (returns true if VR is active)
 * [[Derail Valley specific entry points]] (OnMenuLoad, OnGameLoad, OnSave)
 * [[Load Assets functions]]
 * [[Custom Mod Settings]] (requires [Better Mod Menu UI](https://www.nexusmods.com/derailvalley/mods/422))     
