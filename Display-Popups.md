@@ -1,4 +1,4 @@
-Easy way to display in game popups (confirm, cancel, etc...)
+Easy way to display in game popups (confirm, cancel, etc...)    
 (Uses prefabs already available in game for popups)
 
 ## DVModUI.ShowPopupMessage
